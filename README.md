@@ -38,7 +38,9 @@ I enjoy learning new technologies, solving problems and building practical proje
 
 ## 🤝 Let's Connect
 
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn:www.linkedin.com/in/jagathi-nagamani-jonnalagadda-561005346
+
+
 - GitHub: https://github.com/Jagathinagamani-1a1246
 
 ---
