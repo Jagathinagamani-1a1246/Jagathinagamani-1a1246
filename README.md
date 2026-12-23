@@ -1,6 +1,6 @@
 # Hi, I'm Jagathi Nagamani Jonnalagadda 👋
 
-### Aspiring AI Engineer | Data Analytics Enthusiast
+### Aspiring AI Engineer 
 
 I'm a final-year B.Tech Information Technology student passionate about Artificial Intelligence, Data Analytics and Software Development.
 
